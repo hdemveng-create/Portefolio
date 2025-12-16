@@ -1,0 +1,225 @@
+body, body pre{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    background-color: rgb(0, 0, 52);
+}
+
+
+/************************ HEADER *******************************/
+
+/*Ici je stylise la première div du header*/
+header{
+    height: 80px;
+}
+#logo{
+    display: inline-block;
+    height: 80px;
+    padding-top: 20px;
+    width: 20%;
+    line-height: 5px;
+}
+
+#nom_logo{
+    display: inline;
+    padding: 10px 1px;
+    background-color: rgb(255, 208, 0);
+    font-weight: 700;
+    border-radius: 10px;
+    border: 1px solid rgb(255, 208, 0);
+    color: black;
+}
+
+#nom_proprietaire{
+    font-size: 19px;
+    font-weight: 900;
+    margin-top: 25px;
+    color: white;
+}
+
+#metier{
+    opacity: 0.8;
+    font-size: 13px;
+    margin-top: -5px;
+    font-weight: 700;
+    color: azure;
+}
+
+/*Ici je stylise la deuxième div du header*/
+#menu_navigation{
+    float: right;
+    width: 30%;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#menu_navigation a{
+    text-decoration: none;
+    color: white;
+}
+
+#menu_navigation a p{
+    font-weight: 700;
+    font-size: 13px;
+}
+
+#menu_navigation a #bouton{
+    padding: 10px;
+    border: 1px solid rgb(255, 187, 0);
+    border-radius: 10px;
+    background-color: rgb(255, 208, 0);
+    color: black;
+}
+
+
+/*Ici, je stylise le permier texte du porte folio*/
+#texte_introductif, #outils p{
+    font-size: 14px;
+    opacity: 0.8;
+}
+#outils{
+    width: 25%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#outils p{
+    border-radius: 15px;
+    padding: 3px;
+    background-color: rgba(255, 255, 255, 0.178);
+    font-weight: 900;
+}
+
+/*Ici je stylise le titre h2*/
+h2{
+    color: rgb(255, 187, 0);
+}
+
+
+/*Ici je stylise la section services*/
+
+#services{
+    height: 300px;
+    display: flex;
+    justify-content: left;
+}
+
+.div_service{
+    height: inherit;
+    width: 12%;
+    margin-right: 1%;
+    background-color: rgba(0, 0, 0, 0.485);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 5px 8px;
+}
+
+.outils{
+    position: absolute;
+    bottom: 5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;  
+    width: inherit; 
+}
+
+.outils p:first-child{
+    margin-right: 15%;
+}
+
+.outils p{
+    border-radius: 15px;
+    padding: 3px;  
+    font-size: 13px;
+    font-weight: 900;
+    color: rgb(255, 208, 0);
+    background-color: rgba(255, 208, 0, 0.237);  
+}
+
+.texte_div_service{
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.621);
+}
+
+/*Ici je stylise la balise #a_propos*/
+#a_propos{
+    margin-top: 3%;
+}
+
+
+/*Ici je stylise le footer*/
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 2%;
+    margin-top: 5%;
+}
+
+
+/*Ici je stylise la balise #aside1*/
+#aside1{
+    position: absolute;
+    right: 10%;
+    top: 35%;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px; 
+    background-color: rgba(0, 0, 0, 0.393);
+}
+
+#aside1 h4{
+    font-weight: 900;
+}
+
+#aside1 #donnees{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#aside1 section #partie2{
+    text-align: right;
+}
+
+#aside1 section p{
+    font-weight: 900;
+    font-size: 14px;
+}
+
+#aside1 #aside1_texte{
+    color: rgba(255, 255, 255, 0.621);
+}
+
+/*Ici je stylise la balise aside2*/
+#aside2{
+    position: absolute;
+    right: 12%;
+    top: 102%;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px; 
+    background-color: rgba(0, 0, 0, 0.393);
+}
+
+#aside2 #email{
+    font-weight: 900;
+    font-size: 14px;
+}
+
+#aside2 input{
+    padding: 10px;
+    font-weight: 900;
+    border-radius: 10px;
+    background-color: rgb(255, 208, 0);
+}
+
+#aside2 #aside2_texte{
+    color: rgba(255, 255, 255, 0.621);
+}
